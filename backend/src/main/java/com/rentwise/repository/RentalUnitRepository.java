@@ -1,0 +1,1 @@
+package com.rentwise.repository; import com.rentwise.model.RentalUnit; import org.springframework.data.jpa.repository.JpaRepository; public interface RentalUnitRepository extends JpaRepository<RentalUnit,Long> {}
